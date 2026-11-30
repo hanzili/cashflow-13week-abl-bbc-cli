@@ -1,0 +1,38 @@
+{
+  "name": "cashflow-13week-abl-bbc-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 13-week direct cash flow forecasting ($0.00 integer-cent rollforward), Commercial Bank ABL Borrowing Base Certificates (>25% cross-aging taint, 20% concentration cap), Bank Debt Covenants (FCCR, liquidity, leverage), and Cash Conversion Cycle (DSO/DIO/DPO/CCC).",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "bin": {
+    "cashflow13": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "cash-flow",
+    "13-week-cash-flow",
+    "borrowing-base",
+    "treasury",
+    "cfo",
+    "abl",
+    "turnaround",
+    "finance",
+    "cli",
+    "nodejs"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://cashflow13.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/cashflow-13week-abl-bbc-cli.git"
+  }
+}

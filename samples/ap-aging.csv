@@ -1,0 +1,16 @@
+vendor,bill_no,amount,due_week,priority_tier,category
+"Mid-America Steel Mill",AP-3101,148000.00,1,P1_Critical,Inventory_COGS
+"Pacific Fastener Imports",AP-3108,124000.00,2,P1_Critical,Inventory_COGS
+"Great Lakes Packaging Co",AP-3114,68000.00,3,P2_Core,Inventory_COGS
+"Heartland Freight & LTL",AP-3120,54000.00,4,P1_Critical,Freight_Logistics
+"Precision CNC Tooling",AP-3126,88000.00,5,P2_Core,Inventory_COGS
+"CloudERP & EDI Systems",AP-3131,98000.00,6,P2_Core,Software_Services
+"Mid-America Steel Mill",AP-3139,82000.00,7,P1_Critical,Inventory_COGS
+"Apex Trade Show & Marketing",AP-3144,58000.00,7,P3_Deferrable,Marketing_SG&A
+"Warehouse Forklift Upgrade",AP-3148,46000.00,7,P3_Deferrable,CapEx
+"Pacific Fastener Imports",AP-3155,112000.00,8,P1_Critical,Inventory_COGS
+"Heartland Freight & LTL",AP-3162,58000.00,9,P1_Critical,Freight_Logistics
+"Industrial Coatings Supply",AP-3169,76000.00,10,P2_Core,Inventory_COGS
+"Regional Consulting Group",AP-3174,44000.00,11,P3_Deferrable,Software_Services
+"Mid-America Steel Mill",AP-3181,118000.00,12,P1_Critical,Inventory_COGS
+"Great Lakes Packaging Co",AP-3188,64000.00,13,P2_Core,Inventory_COGS

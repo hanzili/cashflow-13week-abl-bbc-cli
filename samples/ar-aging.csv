@@ -1,0 +1,22 @@
+customer,invoice_no,amount,days_past_due,expected_week,is_foreign,is_contra,is_intercompany
+"Heartland Retail Group",INV-8401,265000.00,14,2,false,false,false
+"Heartland Retail Group",INV-8442,245000.00,28,8,false,false,false
+"Summit Builders Supply",INV-8404,145000.00,18,1,false,false,false
+"Summit Builders Supply",INV-8460,110000.00,5,9,false,false,false
+"Great Plains Industrial",INV-8409,125000.00,22,3,false,false,false
+"Great Plains Industrial",INV-8471,105000.00,9,10,false,false,false
+"Apex Fabrication LLC",INV-8112,72000.00,98,0,false,false,false
+"Apex Fabrication LLC",INV-8425,143000.00,34,11,false,false,false
+"Cascade Mechanical Corp",INV-8415,115000.00,19,4,false,false,false
+"Cascade Mechanical Corp",INV-8484,80000.00,7,12,false,false,false
+"Red River Logistics",INV-8418,102000.00,26,5,false,false,false
+"Red River Logistics",INV-8490,80000.00,11,13,false,false,false
+"BlueRidge Equipment Co",INV-8421,98000.00,12,4,false,false,false
+"BlueRidge Equipment Co",INV-8495,70000.00,4,10,false,false,false
+"Harborline Distributors",INV-8138,22000.00,94,0,false,false,false
+"Harborline Distributors",INV-8430,132000.00,21,6,false,false,false
+"Prairie State Hardware",INV-8433,142000.00,16,8,false,false,false
+"Tri-County HVAC Wholesale",INV-8439,163000.00,31,7,false,false,false
+"Tri-County HVAC Wholesale",INV-8502,74000.00,8,12,false,false,false
+"NorthStar Canada Distribution",INV-8448,64000.00,15,9,true,false,false
+"Great Lakes Packaging Co",INV-8451,48000.00,20,6,false,true,false

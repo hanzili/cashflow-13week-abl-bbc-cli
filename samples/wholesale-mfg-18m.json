@@ -1,0 +1,366 @@
+{
+  "id": "wholesale_mfg",
+  "name": "$18M Wholesale / Manufacturing SMB",
+  "tagline": "Week 7 bi-weekly payroll trough (~$185K ABL auto-sweep), 12 AR customers (1 cross-aging taint + 1 concentration cap)",
+  "badge": "Default ABL",
+  "arInvoices": [
+    {
+      "id": "ar-1a",
+      "customer": "Heartland Retail Group",
+      "invoiceNo": "INV-8401",
+      "amount": 265000,
+      "daysPastDue": 14,
+      "expectedWeek": 2
+    },
+    {
+      "id": "ar-1b",
+      "customer": "Heartland Retail Group",
+      "invoiceNo": "INV-8442",
+      "amount": 245000,
+      "daysPastDue": 28,
+      "expectedWeek": 8
+    },
+    {
+      "id": "ar-2a",
+      "customer": "Summit Builders Supply",
+      "invoiceNo": "INV-8404",
+      "amount": 145000,
+      "daysPastDue": 18,
+      "expectedWeek": 1
+    },
+    {
+      "id": "ar-2b",
+      "customer": "Summit Builders Supply",
+      "invoiceNo": "INV-8460",
+      "amount": 110000,
+      "daysPastDue": 5,
+      "expectedWeek": 9
+    },
+    {
+      "id": "ar-3a",
+      "customer": "Great Plains Industrial",
+      "invoiceNo": "INV-8409",
+      "amount": 125000,
+      "daysPastDue": 22,
+      "expectedWeek": 3
+    },
+    {
+      "id": "ar-3b",
+      "customer": "Great Plains Industrial",
+      "invoiceNo": "INV-8471",
+      "amount": 105000,
+      "daysPastDue": 9,
+      "expectedWeek": 10
+    },
+    {
+      "id": "ar-4a",
+      "customer": "Apex Fabrication LLC",
+      "invoiceNo": "INV-8112",
+      "amount": 72000,
+      "daysPastDue": 98,
+      "expectedWeek": 0
+    },
+    {
+      "id": "ar-4b",
+      "customer": "Apex Fabrication LLC",
+      "invoiceNo": "INV-8425",
+      "amount": 143000,
+      "daysPastDue": 34,
+      "expectedWeek": 11
+    },
+    {
+      "id": "ar-5a",
+      "customer": "Cascade Mechanical Corp",
+      "invoiceNo": "INV-8415",
+      "amount": 115000,
+      "daysPastDue": 19,
+      "expectedWeek": 4
+    },
+    {
+      "id": "ar-5b",
+      "customer": "Cascade Mechanical Corp",
+      "invoiceNo": "INV-8484",
+      "amount": 80000,
+      "daysPastDue": 7,
+      "expectedWeek": 12
+    },
+    {
+      "id": "ar-6a",
+      "customer": "Red River Logistics",
+      "invoiceNo": "INV-8418",
+      "amount": 102000,
+      "daysPastDue": 26,
+      "expectedWeek": 5
+    },
+    {
+      "id": "ar-6b",
+      "customer": "Red River Logistics",
+      "invoiceNo": "INV-8490",
+      "amount": 80000,
+      "daysPastDue": 11,
+      "expectedWeek": 13
+    },
+    {
+      "id": "ar-7a",
+      "customer": "BlueRidge Equipment Co",
+      "invoiceNo": "INV-8421",
+      "amount": 98000,
+      "daysPastDue": 12,
+      "expectedWeek": 4
+    },
+    {
+      "id": "ar-7b",
+      "customer": "BlueRidge Equipment Co",
+      "invoiceNo": "INV-8495",
+      "amount": 70000,
+      "daysPastDue": 4,
+      "expectedWeek": 10
+    },
+    {
+      "id": "ar-8a",
+      "customer": "Harborline Distributors",
+      "invoiceNo": "INV-8138",
+      "amount": 22000,
+      "daysPastDue": 94,
+      "expectedWeek": 0
+    },
+    {
+      "id": "ar-8b",
+      "customer": "Harborline Distributors",
+      "invoiceNo": "INV-8430",
+      "amount": 132000,
+      "daysPastDue": 21,
+      "expectedWeek": 6
+    },
+    {
+      "id": "ar-9a",
+      "customer": "Prairie State Hardware",
+      "invoiceNo": "INV-8433",
+      "amount": 142000,
+      "daysPastDue": 16,
+      "expectedWeek": 8
+    },
+    {
+      "id": "ar-10a",
+      "customer": "Tri-County HVAC Wholesale",
+      "invoiceNo": "INV-8439",
+      "amount": 163000,
+      "daysPastDue": 31,
+      "expectedWeek": 7
+    },
+    {
+      "id": "ar-10b",
+      "customer": "Tri-County HVAC Wholesale",
+      "invoiceNo": "INV-8502",
+      "amount": 74000,
+      "daysPastDue": 8,
+      "expectedWeek": 12
+    },
+    {
+      "id": "ar-11a",
+      "customer": "NorthStar Canada Distribution",
+      "invoiceNo": "INV-8448",
+      "amount": 64000,
+      "daysPastDue": 15,
+      "expectedWeek": 9,
+      "isForeign": true
+    },
+    {
+      "id": "ar-12a",
+      "customer": "Great Lakes Packaging Co",
+      "invoiceNo": "INV-8451",
+      "amount": 48000,
+      "daysPastDue": 20,
+      "expectedWeek": 6,
+      "isContra": true
+    }
+  ],
+  "apBills": [
+    {
+      "id": "ap-1",
+      "vendor": "Mid-America Steel Mill",
+      "billNo": "AP-3101",
+      "amount": 148000,
+      "dueWeek": 1,
+      "priorityTier": "P1_Critical",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-2",
+      "vendor": "Pacific Fastener Imports",
+      "billNo": "AP-3108",
+      "amount": 124000,
+      "dueWeek": 2,
+      "priorityTier": "P1_Critical",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-3",
+      "vendor": "Great Lakes Packaging Co",
+      "billNo": "AP-3114",
+      "amount": 68000,
+      "dueWeek": 3,
+      "priorityTier": "P2_Core",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-4",
+      "vendor": "Heartland Freight & LTL",
+      "billNo": "AP-3120",
+      "amount": 54000,
+      "dueWeek": 4,
+      "priorityTier": "P1_Critical",
+      "category": "Freight_Logistics"
+    },
+    {
+      "id": "ap-5",
+      "vendor": "Precision CNC Tooling",
+      "billNo": "AP-3126",
+      "amount": 88000,
+      "dueWeek": 5,
+      "priorityTier": "P2_Core",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-6",
+      "vendor": "CloudERP & EDI Systems",
+      "billNo": "AP-3131",
+      "amount": 98000,
+      "dueWeek": 6,
+      "priorityTier": "P2_Core",
+      "category": "Software_Services"
+    },
+    {
+      "id": "ap-7",
+      "vendor": "Mid-America Steel Mill",
+      "billNo": "AP-3139",
+      "amount": 82000,
+      "dueWeek": 7,
+      "priorityTier": "P1_Critical",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-8",
+      "vendor": "Apex Trade Show & Marketing",
+      "billNo": "AP-3144",
+      "amount": 58000,
+      "dueWeek": 7,
+      "priorityTier": "P3_Deferrable",
+      "category": "Marketing_SG&A"
+    },
+    {
+      "id": "ap-9",
+      "vendor": "Warehouse Forklift Upgrade",
+      "billNo": "AP-3148",
+      "amount": 46000,
+      "dueWeek": 7,
+      "priorityTier": "P3_Deferrable",
+      "category": "CapEx"
+    },
+    {
+      "id": "ap-10",
+      "vendor": "Pacific Fastener Imports",
+      "billNo": "AP-3155",
+      "amount": 112000,
+      "dueWeek": 8,
+      "priorityTier": "P1_Critical",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-11",
+      "vendor": "Heartland Freight & LTL",
+      "billNo": "AP-3162",
+      "amount": 58000,
+      "dueWeek": 9,
+      "priorityTier": "P1_Critical",
+      "category": "Freight_Logistics"
+    },
+    {
+      "id": "ap-12",
+      "vendor": "Industrial Coatings Supply",
+      "billNo": "AP-3169",
+      "amount": 76000,
+      "dueWeek": 10,
+      "priorityTier": "P2_Core",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-13",
+      "vendor": "Regional Consulting Group",
+      "billNo": "AP-3174",
+      "amount": 44000,
+      "dueWeek": 11,
+      "priorityTier": "P3_Deferrable",
+      "category": "Software_Services"
+    },
+    {
+      "id": "ap-14",
+      "vendor": "Mid-America Steel Mill",
+      "billNo": "AP-3181",
+      "amount": 118000,
+      "dueWeek": 12,
+      "priorityTier": "P1_Critical",
+      "category": "Inventory_COGS"
+    },
+    {
+      "id": "ap-15",
+      "vendor": "Great Lakes Packaging Co",
+      "billNo": "AP-3188",
+      "amount": 64000,
+      "dueWeek": 13,
+      "priorityTier": "P2_Core",
+      "category": "Inventory_COGS"
+    }
+  ],
+  "recurring": {
+    "biWeeklyPayrollAmount": 195000,
+    "payrollStartWeek": 1,
+    "monthlyRentAmount": 42000,
+    "monthlyDebtServiceAmount": 58000,
+    "monthlySalesTaxAmount": 46000,
+    "weeklyInventoryPoAmount": 52000,
+    "weeklyOtherOpexAmount": 24000,
+    "weeklyCashSalesReceipts": 155000
+  },
+  "abl": {
+    "facilityLimit": 1500000,
+    "currentRevolverBalance": 420000,
+    "lettersOfCredit": 50000,
+    "minOperatingCashFloor": 150000,
+    "enableAutoSweep": true,
+    "revolverInterestRatePct": 8.25,
+    "arIneligibleDays": 90,
+    "crossAgingThresholdPct": 25,
+    "concentrationCapPct": 20,
+    "arAdvanceRatePct": 85,
+    "grossInventory": 1180000,
+    "ineligibleInventory": 220000,
+    "inventoryAdvanceRatePct": 50,
+    "inventorySublimit": 600000,
+    "bankReserves": 65000
+  },
+  "covenants": {
+    "companyName": "Midwest Precision Industrial Supply",
+    "startDate": "2026-05-01",
+    "startingCash": 340000,
+    "annualRevenue": 18000000,
+    "annualCogs": 12400000,
+    "ttmEbitda": 1620000,
+    "ttmUnfundedCapex": 180000,
+    "ttmCashTaxes": 140000,
+    "ttmDistributions": 0,
+    "ttmInterestExpense": 285000,
+    "ttmScheduledPrincipal": 420000,
+    "termDebtBalance": 2150000,
+    "minFccrCovenant": 1.15,
+    "minLiquidityCovenant": 350000,
+    "maxLeverageCovenant": 3
+  },
+  "scenario": {
+    "arCollectionSlipWeeks": 0,
+    "arRealizationHaircutPct": 0,
+    "stretchP3ApWeeks": 0,
+    "stretchP2ApWeeks": 0,
+    "payrollCostReductionPct": 0
+  }
+}
