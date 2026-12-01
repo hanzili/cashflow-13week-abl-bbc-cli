@@ -5,6 +5,8 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-brightgreen.svg)](package.json)
 [![Tests: 32 Passing](https://img.shields.io/badge/Tests-32%20passing-brightgreen.svg)](test/engine.test.mjs)
 
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Model 13-week direct cash flow rollforwards, ABL Borrowing Base Certificates, bank covenant headroom, AP stretch sliders, Excel (`.xlsx`) lender workpapers, and board PDF packets with **zero financial data uploaded** — a local-first alternative to Float, Agicap & Jirav. Launch **[CashFlow13Week (`https://cashflow13.hanzilla.co`)](https://cashflow13.hanzilla.co)** · Explore all offline finance tools at **[tools.hanzilla.co](https://tools.hanzilla.co)**
+
 A zero-dependency, 100% offline Node.js CLI & ESM library (`cashflow13`) for CFOs, treasury teams, PE operating partners, turnaround advisors, and commercial borrowers modeling **13-Week Direct Cash Flow Rollforwards**, **Commercial Bank ABL Borrowing Base Certificates (BBC)**, **Bank Debt Covenants**, and **Cash Conversion Cycle (DSO / DIO / DPO / CCC)** — with **zero AR/AP ledgers, customer names, or bank covenant numbers ever leaving your machine**:
 
 1. **13-Week Direct Cash Flow Rollforward (`forecast`):** Exact integer-cent weekly rollforward (`Beginning Cash + Receipts - Disbursements + Net Revolver Financing === Ending Cash` to **`$0.00`** drift), QuickBooks/NetSuite/Xero AR & AP aging CSV parsing, bi-weekly payroll & recurring monthly schedules (rent, sales tax, term debt service), **ABL revolver auto-sweep/paydown** at your minimum operating cash floor, lowest cash trough week, unfunded zero-cash runway date, funding shortfall detection, and **P3/P2 AP vendor stretch liquidity lift**.
@@ -12,9 +14,6 @@ A zero-dependency, 100% offline Node.js CLI & ESM library (`cashflow13`) for CFO
 3. **Bank Debt Covenant Monitor (`covenants`):** Tracks **Fixed Charge Coverage Ratio (FCCR `>= 1.15x`)** with exact EBITDA cushion/shortfall dollars, **Minimum Liquidity Covenant** evaluated at the 13-week trough week, and **Peak Funded Debt / TTM EBITDA Leverage** using peak projected 13-week revolver utilization (`PASS` / `WATCH` / `BREACH`, `--fail-on-breach` exits with code `2`).
 4. **Working Capital & Cash Conversion Cycle (`ccc`):** Calculates **DSO**, **DIO**, **DPO**, and **CCC (`DSO + DIO - DPO`)**, daily cash value of AR and AP days, and exact **5-day DSO / DPO working capital cash unlock**.
 5. **Built-In Synthetic Presets (`sample`):** Ships 4 fictional presets (`wholesale_mfg`, `pe_turnaround`, `saas_runway`, `ecom_peak`) as JSON or ERP-ready AR/AP CSVs.
-
-> **Prefer an interactive browser-local 13-Week Cash Flow, ABL Borrowing Base & Bank Covenant workbench with live liquidity curves, interactive AP stretch sliders, customer taint diagnostics, Excel (`.xlsx`) lender workpapers, and board PDF packets (zero financial data uploaded to any server)?**
-> Use **[CashFlow13Week (`https://cashflow13.hanzilla.co`)](https://cashflow13.hanzilla.co)** · Explore the full offline finance toolkit at **[tools.hanzilla.co (`https://tools.hanzilla.co`)](https://tools.hanzilla.co)**.
 
 ## Quickstart
 
